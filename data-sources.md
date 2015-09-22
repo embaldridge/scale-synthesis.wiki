@@ -10,7 +10,12 @@ Plant databases in Québec
 
 
 
+USGS GAP Species Range maps
+*birds
+*mammals
+*reptiles
+*amphibians
 Database of vertebrate home range sizes  
-Gargantobase  
+Gargantobase(body sizes +)  
 
 Assorted range maps
