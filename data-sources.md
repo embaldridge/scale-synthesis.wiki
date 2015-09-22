@@ -6,7 +6,11 @@ FIA
 NABA - would need access  
 MiscDB   
 STOC (Common Birds Temporal Survey), France  
-Plant databases in Québec 
+Plant databases in Québec
+
+Metagenomic datasets 
+http://metagenomics.anl.gov/metagenomics.cgi?page=MetagenomeProject&project=109
+http://metagenomics.anl.gov/?page=MetagenomeProject
 
 
 
